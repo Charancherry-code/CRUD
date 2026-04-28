@@ -170,32 +170,11 @@ Tasks are stored in the browser's localStorage using the key `tasks`. The data s
 
 ## 🚢 Deployment
 
-### Vercel (Recommended)
+### Deployed through vercel 
 
-1. Push your code to GitHub
-2. Go to [vercel.com](https://vercel.com) and sign in
-3. Click "Add New Project" → Import from GitHub
-4. Select your repository
-5. Vercel auto-detects Vite configuration
-6. Click "Deploy"
+Link:-https://crud-six-liart.vercel.app/
 
-### Netlify
 
-1. Push your code to GitHub
-2. Go to [netlify.com](https://netlify.com) and sign in
-3. Click "Add new site" → Import from GitHub
-4. Configure build settings:
-   - **Build command**: `npm run build`
-   - **Publish directory**: `dist`
-5. Click "Deploy site"
-
-### Other Platforms
-
-The app can be deployed to any platform that supports static sites:
-- GitHub Pages
-- Cloudflare Pages
-- AWS S3 + CloudFront
-- Azure Static Web Apps
 
 ## 🧪 Testing
 
